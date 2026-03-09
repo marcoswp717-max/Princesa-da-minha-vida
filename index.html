@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A minha felicidade</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Montserrat:wght@200;300&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #fcfaf8;
+            --text-main: #4a4a4a;
+            --accent-color: #d4a373;
+            --soft-pink: #f4e1d2;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* Estética Minimalista */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3rem;
+            font-weight: 300;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            font-style: italic;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            opacity: 0.7;
+        }
+
+        /* Contador */
+        #counter-container {
+            margin-top: 40px;
+            padding: 30px;
+            border-top: 1px solid var(--soft-pink);
+            border-bottom: 1px solid var(--soft-pink);
+        }
+
+        .timer {
+            display: flex;
+            gap: 20px;
+            font-size: 1.2rem;
+        }
+
+        .timer-unit {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            color: var(--accent-color);
+        }
+
+        .label {
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Mural de Memórias */
+        .mural {
+            max-width: 800px;
+            padding: 100px 20px;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        .memory-card {
+            margin-bottom: 80px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s ease-out;
+        }
+
+        .memory-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .memory-card p {
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            padding-bottom: 50px;
+            font-size: 0.8rem;
+            opacity: 0.5;
+        }
+        .memory-card img {
+    width: 100%;             /* Faz a imagem ocupar a largura do card */
+    max-width: 700px;        /* Aumenta o tamanho máximo da imagem */
+    height: auto;
+    display: block;
+    margin: 0 auto 25px auto;
+    
+    /* Borda Quadrada e Vermelha */
+    border: 8px solid #cc0000; /* Vermelho mais intenso */
+    border-radius: 0;          /* Garante que fique totalmente quadrada */
+    
+    /* Efeito de destaque */
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15); 
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="subtitle">Minha mãe me colocou no mundo, mas sua mae me deu o MEU mundo</div>
+        <h1>Desde 09 de março de 2009.</h1>
+       <div class="memory-card img"> <img src= "https://i.im.ge/2026/03/09/eg8c6G.9551.jpeg"> </div>
+        
+        <div id="counter-container">
+            <div class="timer" id="timer">
+                <div class="timer-unit">
+                    <span class="number" id="days">00</span>
+                    <span class="label">Dias</span>
+                </div>
+                <div class="timer-unit">
+                    <span class="number" id="hours">00</span>
+                    <span class="label">Horas</span>
+                </div>
+                <div class="timer-unit">
+                    <span class="number" id="minutes">00</span>
+                    <span class="label">Minutos</span>
+                </div>
+                <div class="timer-unit">
+                    <span class="number" id="seconds">00</span>
+                    <span class="label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="mural">
+        <div class="memory-card img"> <img src= "https://i.im.ge/2026/03/09/eg8bSL.9590.jpeg"> </div>
+        <div class="memory-card">
+            <p>Desde que te conheci, viver não é mais a mesma coisa sem você ao meu lado, princesa.</p>
+        </div>
+         <div class="memory-card img"> <img src= "https://i.im.ge/2026/03/09/eg83vc.10026.jpeg"> </div>
+        <div class="memory-card">
+            <p>Este é o nosso espaço. Onde o tempo que passar vai ser aproveitado como se fosse o ultimo, porque tudo com você é inesquecível, obrigado por me deixar estar no mesmo mundo que você.</p>
+        </div>
+<div class="memory-card img">
+    <img src="https://i.im.ge/2026/03/09/eg8Rra.9933.jpeg" alt="Memória">
+</div>
+        <div class="memory-card">
+            <p>Veio de 2009 a menina que merece a eternidade, que merece a felicidade que só Deus consegue compreender.</p>
+        </div>
+    </main>
+
+    <footer>
+        Feito com amor, para Mariana Pires Teixeira. Será que tem mais? 
+    </footer>
+
+    <script>
+        // Configuração da Data de Início
+        const startDate = new Date("March 9, 2009 00:00:00").getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const distance = now - startDate;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days;
+            document.getElementById("hours").innerText = hours;
+            document.getElementById("minutes").innerText = minutes;
+            document.getElementById("seconds").innerText = seconds;
+        }
+
+        // Animação de Scroll (Revelar memórias)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.memory-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
